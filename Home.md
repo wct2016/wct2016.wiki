@@ -12,7 +12,9 @@
 	- [Jade](https://github.com/wct2016/web/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB#jade)
 	- [CSS(SCSS)](https://github.com/wct2016/web/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%A#cssscss)
 	- [ファイルの命名規則](https://github.com/wct2016/web/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB#%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E5%91%BD%E5%90%8D%E8%A6%8F%E5%89%87)
-	- [画像](https://github.com/wct2016/web/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB#%E7%94%BB%E5%83%8F)
+	- [画像]
+(https://github.com/wct2016/web/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB#%E7%94%BB%E5%83%8F)
+- [[Foundation]]
 - [[Slack 運用方法]]
 - [[git & GitHub 運用方法]]
 	- [GitHub Flow]()
