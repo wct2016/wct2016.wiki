@@ -6,6 +6,7 @@
 	- [WordPress のローカル環境構築](https://github.com/wct2016/web/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#1-wordpress-%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
 	- [フロントエンドのローカル環境構築](https://github.com/wct2016/web/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#2-%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
 - [[テーマ制作概要]]
+       - [注意事項](https://github.com/wct2016/web/wiki/%E3%83%86%E3%83%BC%E3%83%9E%E5%88%B6%E4%BD%9C%E6%A6%82%E8%A6%81#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85)
 - [[コーディングルール]]
 	- [HTML](https://github.com/wct2016/web/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB#html)
 	- [Jade](https://github.com/wct2016/web/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB#jade)
