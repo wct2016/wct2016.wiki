@@ -20,3 +20,4 @@
 	- [作業フロー](#)
 - [[コンテンツの表記について]]
 - [[参考資料]]
+- [WordCamp Organizer Handbook: Web Preference](https://make.wordpress.org/community/handbook/wordcamp-organizer-handbook/first-steps/web-presence/)
