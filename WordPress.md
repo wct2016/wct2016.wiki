@@ -13,7 +13,7 @@ WordPress ログイン情報
 
 wp-config.php
 
-```
+```php
 define( 'WP_HOME', 'http://wct2016.dev' );
 define( 'WP_SITEURL', 'http://wct2016.dev' );
 define( 'JETPACK_DEV_DEBUG', true ); // ローカル環境の WordPress で Jetpack を有効化するにはこの記述を追加
