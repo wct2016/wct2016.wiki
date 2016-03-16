@@ -1,3 +1,7 @@
+URL
+
+http://wct2016.dev
+
 WordPress ログイン情報
 
 - user: admin
