@@ -10,10 +10,10 @@
 
 ## データベース
 
-- データベース名: wordpress
-- ユーザー名: wordpress
-- pass: wordpress
-- ホスト名: localhost
+- database: wordpress
+- user: wordpress
+- password: wordpress
+- host: localhost
 
 ## wp-config.php
 
