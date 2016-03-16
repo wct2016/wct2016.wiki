@@ -1,21 +1,19 @@
-URL
+ホスト名(URL): `http://wct2016.dev`
 
-`http://wct2016.dev`
-
-WordPress ログイン情報
+## WordPress ログイン情報
 
 - user: admin
 - pass: admin
 - main: vccw@example.com
 
-データベース
+## データベース
 
 - データベース名: wordpress
 - ユーザー名: wordpress
 - pass: wordpress
 - ホスト名: localhost
 
-wp-config.php
+## wp-config.php
 
 ```php
 define( 'WP_HOME', 'http://wct2016.dev' );
