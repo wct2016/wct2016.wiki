@@ -9,7 +9,7 @@ WordCamp Base Redux
 vccw + gulp の使用を前提としていますが、git で管理するのはテーマのみです。
 詳細は [[set up local environment]] を参照してください。
 
-WordPress の設定等を統一したいので、site.tml を編集する際は [[Wiki の site.yml]] と同じ内容にしてください。
+WordPress の設定等を統一したいので、site.tml を編集する際は Wiki の [[site.yml]] と同じ内容にしてください。
 
 ## コーディングルール
 
