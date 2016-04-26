@@ -6,7 +6,8 @@ WordCamp Base Redux
 
 ## 環境構築
 
-[[set up local environment]] を参照
+vccw + gulp の使用を前提としています。
+詳細は [[set up local environment]] を参照してください。
 
 ## コーディングルール
 
