@@ -1,12 +1,24 @@
-# 採用するテーマ
+# テーマ制作概要
+
+## 採用するテーマ
 
 WordCamp Base Redux
 
-# 注意事項
+## 注意事項
 
-- 画像は WordPress の `メディア` にアップロードするため、月ごとにパスが変わる
-  - 基本のパスは `files/2016/<month>`
+### 画像
+画像は WordPress の `メディア` にアップロードするため、月ごとにパスが変わります。
+CSS の `background-image` などで画像を使用するときは、画像のパスに注意してください。
+
+  - 基本のパスは `files/2016/{month}/*.*`
   - 例: 2月に `sample.jpg` を WordPress にアップロードした場合の画像パスは、`files/2016/02/sample.png` になる
-  - スプライト画像は極力使わない
-- JS, PHP の使用はできない
-- 本番環境のテーマの `style.css` は、**GitHub の最新の master 上の `style.css` を手動で反映**
+
+そのため、スプライト画像は極力使わないようにしてください。
+
+### デプロイ
+
+#### staging
+Deploybot.com というサービスを利用して、master に push されたら自動デプロイされるようにしています。そのため、master への変更やプルリクは**必ずブランチを切って作業・確認した上で行ってください。**
+
+#### production
+**本番環境のテーマの `style.css` は、**GitHub の最新の master 上の `style.css` を手動で反映**します。
