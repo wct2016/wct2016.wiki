@@ -10,8 +10,12 @@ WordCamp Base Redux
 
 ## コーディングルール
 
-厳密に要求するものではありませんが、迷った時の参考にしてください。
-[[coding standards]]
+[[coding standards]]: 厳密に要求するものではありませんが、迷った時の参考にしてください。
+
+## Foundation
+
+CSS フレームワークの Foundation を採用しています。
+Foundation の具体的なドキュメントは [http://foundation.zurb.com/sites/docs/](http://foundation.zurb.com/sites/docs/) を参照してください。
 
 ## 注意事項
 
