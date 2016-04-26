@@ -99,7 +99,7 @@ $ cd wct2016;
   cp provision/default.yml site.yml
 ```
 
-1. `provision/default.yml` を `site.yml` という名前にしてコピーして編集してください。
+1. `provision/default.yml` を `site.yml` という名前にしてコピーします。
 1. WordPress の設定等を統一したいので、[Wiki の site.yml](https://github.com/wct2016/wct2016/wiki/site.yml) の内容をコピペしてください。
 
 
