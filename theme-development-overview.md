@@ -4,6 +4,15 @@
 
 WordCamp Base Redux
 
+## 環境構築
+
+[[set up local environment]] を参照
+
+## コーディングルール
+
+厳密に要求するものではありませんが、迷った時の参考にしてください。
+[[coding standards]]
+
 ## 注意事項
 
 ### 画像
