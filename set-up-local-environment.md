@@ -170,8 +170,8 @@ $ brew install node
 ### 2-2. 必要なものをインストール
 
 1. `$ pwd` のコマンドで、自分が今どこのディレクトリ上にいるのか確認します。
-  - `/path/to/wordcamp-base-v2/` にいれば OK です。
-  - `wordcamp-base-v2` 上にいなければ、`$ cd` を使って `wordcamp-base-v2` まで移動してください。
+  - `/path/to/themes/wct2016/` にいれば OK です。
+  - `wct2016` 上にいなければ、`$ cd` を使って `wct2016` まで移動してください。
 1. 必要な node_modules をインストールします。
 
 ```
