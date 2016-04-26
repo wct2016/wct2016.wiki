@@ -7,8 +7,8 @@ WordCamp Base Redux
 ## 注意事項
 
 ### 画像
-画像は WordPress の `メディア` にアップロードするため、月ごとにパスが変わります。
-CSS の `background-image` などで画像を使用するときは、画像のパスに注意してください。
+画像はすべて WordPress の `メディア` に手動でアップロードします。
+画像のパスは月ごとに変わるので、CSS の `background-image` などで画像を使用するときは、画像のパスに注意してください。
 
   - 基本のパスは `files/2016/{month}/*.*`
   - 例: 2月に `sample.jpg` を WordPress にアップロードした場合の画像パスは、`files/2016/02/sample.png` になる
