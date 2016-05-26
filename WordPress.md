@@ -26,10 +26,9 @@ define( 'FORCE_SSL_ADMIN', false );
 define( 'SAVEQUERIES', false );
 ```
 
-
-## テーマ
-
 ## プラグイン
+
+vccw の初回起動時にいくつかプラグインがインストールされます。その他必要なものは `src/plugins/` ディレクトリにあるので、すべてのプラグインを WordPress の `plugins` ディレクトリにコピーしてください。その後 WordPress の管理画面内ですべてのプラグインを有効化します。
 
 ### Jetpack
 
