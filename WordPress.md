@@ -31,4 +31,8 @@ define( 'SAVEQUERIES', false );
 
 ## プラグイン
 
+### Jetpack
+
+ローカル環境で Jetpack の機能を使えるようにするには、`wp-config.php` にて `define( 'JETPACK_DEV_DEBUG', true );` としてください。
+
 ## 設定
