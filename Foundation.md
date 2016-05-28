@@ -60,3 +60,23 @@ foundation/
 ブレイクポイントの数値は、`core/_settings.scss` の Media Queries の箇所で編集できます。
 
 ## Grid
+
+コンテンツ幅の max-width は `1080px` に指定しています。
+
+_config.scss
+```sass
+$maxWidth           : 1080px;
+```
+
+_settings.scss
+```sass
+// b. Grid
+// - - - - - - - - - - - - - - - - - - - - - - - - -
+
+// $include-html-grid-classes: $include-html-classes;
+// $include-xl-html-grid-classes: false;
+
+$row-width: $maxWidth;
+// $total-columns: 12;
+// $column-gutter: rem-calc(30);
+```
