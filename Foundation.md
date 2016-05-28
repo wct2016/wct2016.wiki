@@ -7,7 +7,7 @@
 
 [http://foundation.zurb.com/sites/docs/v/5.5.3/media-queries.html](http://foundation.zurb.com/sites/docs/v/5.5.3/media-queries.html)
 
-```scss
+```sass
 @media #{$small-up} { }
 @media #{$small-only} { }
 
