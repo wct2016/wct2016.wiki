@@ -25,7 +25,7 @@
 ```
 
 例
-```scss
+```sass
 .entry-title {
   font-size: rem-calc(16);
   @media #{$medium-up} {
