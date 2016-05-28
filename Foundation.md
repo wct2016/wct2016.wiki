@@ -3,6 +3,13 @@
 
 **公式ドキュメント: [http://foundation.zurb.com/sites/docs/v/5.5.3/](http://foundation.zurb.com/sites/docs/v/5.5.3/)**
 
+テーマで `@import` している Foundation の mixin
+- [Media Queries](https://github.com/wct2016/wct2016/wiki/Foundation#media-queries)
+- [Grid](https://github.com/wct2016/wct2016/wiki/Foundation#grid)
+- [Forms](https://github.com/wct2016/wct2016/wiki/Foundation#forms)
+
+上記以外で Foundation の mixin を活用したい場合、`_foudation.scss` 内を参照してください。該当するもののコメントアウトを解除すれば OK です。
+
 ## 構成
 
 ```
