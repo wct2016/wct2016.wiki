@@ -4,7 +4,7 @@
 
 ## 目次
 
-- [[theme development overview]]
+- **[[theme development overview]]** まずはここから読んで!
   - [[set up local environment]]
     - [[site.yml]]
   - [[coding standards]]
