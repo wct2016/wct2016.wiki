@@ -3,6 +3,28 @@
 
 **公式ドキュメント: [http://foundation.zurb.com/sites/docs/v/5.5.3/](http://foundation.zurb.com/sites/docs/v/5.5.3/)**
 
+## 構成
+
+```
+core/
+├── _config.scss
+├── _default.scss
+├── _foundation.scss
+├── _mixins.scss
+├── _placeholder.scss
+├── _settings.scss
+└── foundation/
+```
+
+### Foundation
+```
+_foundation.scss
+_settings.scss
+foundation/
+
+- `_config.scss` で変数を定義し、`_settings.scss` で `config` で定義した変数を記述しています。
+- Foundation はすべて用意された mixin を使うことでカスタマイズしています。
+
 ## Media Queries
 
 [http://foundation.zurb.com/sites/docs/v/5.5.3/media-queries.html](http://foundation.zurb.com/sites/docs/v/5.5.3/media-queries.html)
