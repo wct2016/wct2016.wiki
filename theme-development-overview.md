@@ -17,7 +17,7 @@ WordPress の設定等を統一したいので、site.yml を編集する際は 
 
 ## Foundation
 
-CSS フレームワークの Foundation を採用しています。わからないことがあれば、[[Foudnation]] を参考にしてください。
+CSS フレームワークの Foundation を採用しています。わからないことがあれば、[[Foundnation]] を参考にしてください。
 
 ## 注意事項
 
