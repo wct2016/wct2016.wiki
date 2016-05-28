@@ -30,6 +30,7 @@ foundation/
 
 [http://foundation.zurb.com/sites/docs/v/5.5.3/media-queries.html](http://foundation.zurb.com/sites/docs/v/5.5.3/media-queries.html)
 
+mixin
 ```sass
 @media #{$small-up} { }
 @media #{$small-only} { }
@@ -83,6 +84,7 @@ $row-width: $maxWidth;
 // $column-gutter: rem-calc(30);
 ```
 
+mixin
 ```sass
 .your-row-class{
   @include grid-row($behavior: nest) // Other options include collapse and nest-collapse.
