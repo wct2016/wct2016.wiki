@@ -83,7 +83,7 @@ $row-width: $maxWidth;
 // $column-gutter: rem-calc(30);
 ```
 
-```
+```sass
 .your-row-class{
   @include grid-row($behavior: nest) // Other options include collapse and nest-collapse.
   // Default $behavior value is false
