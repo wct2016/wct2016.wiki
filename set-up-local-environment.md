@@ -51,7 +51,7 @@ Vagrant 1.8.1
 
 ##### 出力結果が `>= 1.8` (1.8以上)
 
-[次に進んで](https://github.com/wct2016/wct2016/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#virtual-box-%E3%81%A8-vagrant-%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%8C%E5%AE%8C%E4%BA%86%E3%81%97%E3%81%9F%E3%82%89)ください。
+[次に進んで](https://github.com/wct2016/wct2016/wiki/set-up-local-environment#1-2-vccw-%E3%82%92%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3%E3%81%99%E3%82%8B)ください。
 
 ##### 出力結果が 1.8以下
 
