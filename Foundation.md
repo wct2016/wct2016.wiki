@@ -61,6 +61,8 @@ foundation/
 
 ## Grid
 
+[http://foundation.zurb.com/sites/docs/v/5.5.3/components/grid.html](http://foundation.zurb.com/sites/docs/v/5.5.3/components/grid.html)
+
 コンテンツ幅の max-width は `1080px` に指定しています。
 
 _config.scss
@@ -80,3 +82,20 @@ $row-width: $maxWidth;
 // $total-columns: 12;
 // $column-gutter: rem-calc(30);
 ```
+
+例
+```sass
+.wrapper {
+	@include grid-row();
+}
+.primary {
+	@include grid-column($columns: 8);
+}
+.sidebar{
+	@include grid-column($columns: 4);
+}
+```
+
+## Forms
+
+[http://foundation.zurb.com/sites/docs/v/5.5.3/components/forms.html](http://foundation.zurb.com/sites/docs/v/5.5.3/components/forms.html)
