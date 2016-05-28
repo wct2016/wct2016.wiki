@@ -83,16 +83,43 @@ $row-width: $maxWidth;
 // $column-gutter: rem-calc(30);
 ```
 
+```
+.your-row-class{
+  @include grid-row($behavior: nest) // Other options include collapse and nest-collapse.
+  // Default $behavior value is false
+}
+.your-column-grid-class {
+  @include grid-column(
+    // Control the number of columns
+    $columns:4,
+    // Specify whether or not this is the last column in the row
+    $last-column:true,
+    // Choose whether or not to center this column
+    $center:true,
+    // Choose the number of columns to offset this element by
+    $offset:3,
+    // Specify how many columns to push this element past
+    $push:3,
+    // Specify how many columns to pull this element past
+    $pull:9,
+    // Set to true to remove column padding
+    $collapse:true,
+    // Specify the float direction
+    $float:right
+  );
+}
+```
+
 例
 ```sass
 .wrapper {
-	@include grid-row();
+  @include grid-row();
 }
 .primary {
-	@include grid-column($columns: 8);
+  @include grid-column($columns: 8);
 }
 .sidebar{
-	@include grid-column($columns: 4);
+  @include grid-column($columns: 4);
 }
 ```
 
