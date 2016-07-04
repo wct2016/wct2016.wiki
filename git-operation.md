@@ -7,8 +7,9 @@
 
 ブランチは3種類
 
-- 作業する際は必ず develop からブランチを切る
-- master / develop に commit / push / PR はしない
+- 作業する際は必ず** develop から**ブランチを切る
+- プルリクエスト(PR)は **必ず develop に送る**
+- master / develop に**直接 commit / push はしない**
 
 ## デプロイ
 ### ステージングサイト
