@@ -1,4 +1,3 @@
-## 運用ルール
 ## Issue
 ### Milestone
 1. 1週間単位で設定された小さなマイルストーン: `sprint_{date}`
@@ -20,7 +19,7 @@
 - プルリクエスト(PR)は **必ず develop に送る**
 - master / develop に**直接 commit / push はしない**
 
-## Deployment
+## デプロイ
 ### ステージングサイト
 - develop への push がトリガーとなってステージングサイトに自動デプロイ
 - develop から master へのマージがデプロイの代わりになる
