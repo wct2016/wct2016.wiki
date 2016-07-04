@@ -9,7 +9,7 @@
     - [[site.yml]]
   - [[coding standards]]
   - [[Foundation]]
-- [[operation]]
+- [[git operation]]
 - [[contents guideline]]
 - [[recourses]]
 - [[WordPress]]
