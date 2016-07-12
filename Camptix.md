@@ -25,7 +25,7 @@ WordCamp Tokyo 2015
 ### 決済
 
 #### Paypal
-
+WordPress の管理画面での設定は下記
 >- 有効: はい
 >- 定義済みのアカウント: WordPress Community Support (PBC)
 
