@@ -2,11 +2,36 @@
 
 ***
 
-## チケット入手時に入力した、参加者一覧の情報を変更するには ?
+## チケット・参加について
+### 参加者一覧ページに名前や写真自体を表示したくない
+恐れ入りますが、ご自身では表示・非表示の切り替えができません。ご希望の方は[お問い合わせ](https://docs.google.com/forms/d/e/1FAIpQLSebVIoXrSViyVDnag9r6ZpiLTCIPfb9G3yn0JqsZlHAhaJl9A/viewform?c=0&amp;w=1&amp;usp=send_form)にてその旨をお伝えください。運営差タッフが対応します。
+
+### チケット入手時に入力した、参加者一覧の情報を変更するには ?
 
 「WordCamp Tokyo 2016 のチケット」という件名のメールに含まれるリンクをクリックすれば、登録情報を管理できます。Tシャツサイズの変更は8月17日まで受け付けています。
 
-もし、メールが届いていない場合は[お問い合わせ](https://docs.google.com/forms/d/e/1FAIpQLSebVIoXrSViyVDnag9r6ZpiLTCIPfb9G3yn0JqsZlHAhaJl9A/viewform?c=0&w=1&usp=send_form)ください。
+もし、メールが届いていない場合は[お問い合わせ](https://docs.google.com/forms/d/e/1FAIpQLSebVIoXrSViyVDnag9r6ZpiLTCIPfb9G3yn0JqsZlHAhaJl9A/viewform?c=0&amp;w=1&amp;usp=send_form)ください。
+
+### チケットの購入が済んだのに、登録完了のメールが届きません。
+チケットの登録フォームにメールアドレスを誤って入力した可能性があります。運営スタッフがお調べしますので、フォームに入力したお名前とメールアドレスを明記のうえ運営まで[お問い合わせ](https://docs.google.com/forms/d/e/1FAIpQLSebVIoXrSViyVDnag9r6ZpiLTCIPfb9G3yn0JqsZlHAhaJl9A/viewform?c=0&amp;w=1&amp;usp=send_form)ください。
+
+### チケットのキャセルをするには?
+**有料チケット**
+「WordCamp Tokyo 2016 のチケット」という件名のメールに含まれるリンクからキャンセルできます。
+
+**無料チケット**
+18歳未満の方向けのチケット・コントリビューターデイチケット・チームハッカソンチケットは、チケットシステムの仕様上ご自身でチケットのキャンセル手続きができません。恐れ入りますが、運営スタッフがキャンセル手続きをしますので[お問い合わせ](https://docs.google.com/forms/d/e/1FAIpQLSebVIoXrSViyVDnag9r6ZpiLTCIPfb9G3yn0JqsZlHAhaJl9A/viewform?c=0&amp;w=1&amp;usp=send_form)からご連絡ください。
+
+### 当日参加できなくなってしまいました。友人・知人にチケットを譲ってもいいですか?
+はい、可能です。その際は、「WordCamp Tokyo 2016 のチケット」というメールを必ず相手の方に転送してください。
+
+### 懇親会のみの参加も可能ですか?
+本編と懇親会は別となっていますので、懇親会のみの参加も可能です。
+その場合、懇親会受付開始時刻、もしくは懇親会開始まで入場できない場合がありますのでご了承ください。
+
+### チケットフォームにある「クーポンコード」とは何ですか？
+こちらはスタッフやスポンサーなど関係者用クーポンコード欄となっており、クーポンコードをお持ちでない場合、入力いただく必要はございません。
+
 
 ## 写真・動画撮影に関する注意事項はありますか ?
 
