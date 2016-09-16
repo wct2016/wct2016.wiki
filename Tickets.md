@@ -1,1 +1,0 @@
-![参加者](https://www.dropbox.com/s/fa6c3i3n2sggh9d/attendee.png?dl=0)
